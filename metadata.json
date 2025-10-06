@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Social Media Dashboard",
+  "description": "A modern, responsive social media dashboard that provides key metrics, visualizes data through charts, and leverages the Gemini API to generate content ideas.",
+  "requestFramePermissions": []
+}
